@@ -41,7 +41,7 @@ DEEPFAKE_EXTENSION/
 ## 🚀 Installation & Setup
 ### 1️⃣ Clone the Repository
 ```sh
-git clone https://github.com/torichoudhury/Deepfake-Detection-chrome-Extension.git
+git clone 
 
 ```
 ### 2️⃣ Install Dependencies
@@ -68,6 +68,7 @@ pip install -r requirements.txt
 1. Click on the extension icon in chrome
 2. The extension will **analyze media on the page by using a snipping tool**
 3. View history of scans in the **dashboard**
+
 
 
 
