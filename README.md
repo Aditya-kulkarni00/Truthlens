@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="icon.png.png" alt="Deepfake Extension Logo" width="200">
-</p>
 
 # Trthlens  (Deepfake Detection chrome Extension)
 
@@ -71,6 +68,7 @@ pip install -r requirements.txt
 1. Click on the extension icon in chrome
 2. The extension will **analyze media on the page by using a snipping tool**
 3. View history of scans in the **dashboard**
+
 
 
 
